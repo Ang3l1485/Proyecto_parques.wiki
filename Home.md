@@ -1,1 +1,1 @@
-Welcome to the Proyecto_parques wiki!
+Welcome to the Proyecto Parques wiki!
